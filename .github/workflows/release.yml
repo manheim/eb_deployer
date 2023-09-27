@@ -17,6 +17,7 @@ jobs:
         with:
           release-type: ruby
           package-name: man_eb_deployer
+          version-file: lib/eb_deployer/version.rb
           default-branch: release-please-test
       - uses: actions/checkout@v4
       - name: publish to rubygems
